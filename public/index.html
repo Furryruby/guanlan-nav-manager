@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>观澜 · 投资总览</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body>
+<aside class="sidebar">
+ <a class="brand" href="#overview"><span class="brand-mark">◒</span><span>观澜<small>INVESTMENT COMPASS</small></span></a>
+ <div class="workspace"><span class="avatar">投</span><div>我的投资空间<small>本地个人工作台</small></div><span class="online"></span></div>
+ <div class="nav-caption">资产管理</div>
+ <nav><button data-page="overview" class="active"><span>◫</span>投资总览</button><button data-page="portfolio"><span>◈</span>组合工作台</button><button data-page="products"><span>▤</span>产品与持仓</button><button data-page="methods"><span>∑</span>组合收益口径</button><button data-page="cash"><span>￥</span>组合现金账户</button><button data-page="accounts"><span>♧</span>投资者与账户</button><button data-page="analysis"><span>⌁</span>收益与超额</button></nav>
+ <div class="nav-caption">数据工作台</div>
+ <nav><button data-page="inbox"><span>▱</span>净值收件箱 <b id="pending-badge">0</b></button><button data-page="indices"><span>↗</span>指数基准</button><button data-page="compare"><span>⇄</span>火富牛核对</button><button data-page="settings"><span>⚙</span>同步与设置</button></nav>
+ <nav><button data-page="manual"><span>＋</span>手动输入与缺口</button></nav>
+ <div class="sidebar-bottom"><span class="online"></span> 数据保存在本机<small>IMAP 邮箱 · 只读同步</small><small id="runtime-label">正在确认账本版本</small></div>
+</aside>
+<div class="shell">
+ <header><div class="breadcrumb">我的投资空间 <span>/</span> <b id="crumb">投资总览</b></div><div class="header-actions"><span id="today"></span><span class="private-pill">◈ 本地私有</span></div></header>
+ <main id="main"><div class="loading">正在加载你的投资空间…</div></main>
+ <footer>观澜 INVESTMENT COMPASS <span>让每一笔投资，有迹可循。</span></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+</body></html>

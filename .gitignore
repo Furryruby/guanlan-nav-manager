@@ -1,0 +1,14 @@
+node_modules/
+data/
+reference/
+verification/
+backups/
+outputs/
+.env*
+!.env.example
+mail-secret.txt
+126.txt
+*.log
+*.pdf
+*.xls
+*.xlsx

@@ -1,0 +1,7 @@
+{
+  "port": 4319,
+  "dataDir": "data",
+  "release": "0.1.0",
+  "ledgerId": "guanlan-local",
+  "requiresExistingDatabase": false
+}
