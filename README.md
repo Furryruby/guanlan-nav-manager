@@ -46,7 +46,7 @@ data/、附件、授权码、备份、日志及导出均忽略提交。首次运
 
 ## 开发
 
-npm run check 检查语法。解析器位于 lib/parsers.mjs，确认单解析位于 lib/confirmations.mjs，邮箱位于 lib/mailbox.mjs，组合计算位于 lib/analytics.mjs 和 lib/portfolio-report.mjs。
+npm run check 检查语法，node scripts/privacy-check.mjs 检查Git跟踪的敏感文件与常见凭证格式。自动CI尚未配置。解析器位于 lib/parsers.mjs，确认单解析位于 lib/confirmations.mjs，邮箱位于 lib/mailbox.mjs，组合计算位于 lib/analytics.mjs 和 lib/portfolio-report.mjs。
 
 欢迎使用虚构数据提交模板适配和修复。提交前运行隐私检查，勿附真实邮件、基金账户、净值记录或持仓凭证。
 
